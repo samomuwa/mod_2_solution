@@ -44,7 +44,7 @@
     <div class="col-md-6">
      <h2>Already Bought: {{tb.getboughtlist().length }}</h2>
      <ul>
-       <li ng-show="{{tb.getboughtlist().length > 0}}" ng-repeat="p in tb.getboughtlist()"  > Bought {{p.quantity}}  {{p.name}}</li>
+       <li ng-show="{{tb.getboughtlist().length > 0}}" ng-repeat="p in tb.getboughtlist()"  > Bought {{p.quantity}}  {{p.name}}<button  ng-click="tb.return($index)"><span class="glyphicon glyphicon-remove"></span> Return</button></li>
      </ul>
      <div class="emptyMessage" ng-show="tb.getboughtlist().length == 0">Nothing bought yet.</div>
     </div>

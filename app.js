@@ -24,7 +24,10 @@
         console.log(index);
         shopinglistservice.buy(index);
        }
-       
+        tobuyctrl.return=function(index){
+        console.log(index);
+        shopinglistservice.return(index);
+       }
 
         }
         function shopinglistservice(){
@@ -42,6 +45,11 @@
                 bought.push(products[index]);
                 console.log(bought);
                 products.splice(index,1);
+            }
+
+            service.return=function(index){
+                products.push(bought[index]);
+                bought.splice(index,1);
             }
 
         }
